@@ -1,6 +1,6 @@
 # 4039. Sum of Decoded Numbers
 
-> **Platform:** `LeetCode` | **Topic:** `Arrays` | **Difficulty:** `Medium` | **Languages:** `CPP, JAVA` | [Problem Link](https://leetcode.com/problems/sum-of-decoded-numbers/submissions/2207838167/)
+> **Platform:** `LeetCode` | **Topic:** `Arrays` | **Difficulty:** `Medium` | **Languages:** `PYTHON, JAVA, CPP` | [Problem Link](https://leetcode.com/problems/sum-of-decoded-numbers/)
 
 ---
 
@@ -94,52 +94,29 @@ The `floor()` function returns the integer part of the division.
 
 ## Complexity Analysis
 
-- **Time Complexity:** `O(N²) — Nested loop traversal`
-- **Space Complexity:** `O(N) — Auxiliary data structure storage`
+- **Time Complexity:** `O(N) — Linear scan through the input`
+- **Space Complexity:** `O(1) — Constant auxiliary space (in-place)`
 
 ---
 
 ## Solution
 
-### CPP (`solution.cpp`)
+### PYTHON (`solution.py`)
 
-```cpp
-class Solution {
-public:
-    long long modpow(long long x,long long y){
-        long long MOD = 1e9+7;
-        long long res = 1;
-        while(y>0){
-            if(y & 1){
-                res = res*x % MOD;
-            }
-            x = x*x %MOD;
-            y >>= 1;
-        }
-        return res;
-    }
-    int sumDecoded(vector<long long>& nums) {
-        int n = nums.size();
-        int result = 0;
-        int MOD = 1e9+7;
-        for(int i=0;i<n;i++){
-            long long x = nums[i];
-            long long width = nums[i]%10;
-            long long d = nums[i]/10;
-            string s = to_string(d);
-            string start = s.substr(0,width);
-            string end = s.substr(width);
-            cout<<start<<endl;
-            cout<<end<<endl;
-            long long xi = stoll(start);
-            long long yi = stoll(end);
-            long long p = modpow(xi,yi);
-            p = p%MOD;
-            result = (long long)(result+p)%MOD;
-        }
-        return result;
-    }
-};
+```python
+class Solution:
+    def sumDecoded(self, nums: list[int]) -> int:
+        MOD = 10**9 + 7
+        ans = 0
+        for num in nums:
+            width = num%10
+            Di = floor(num/10)
+            s = str(Di)
+            Xi = int(s[:width])
+            Yi = int(s[-(len(s)-width):])
+            summ = pow(Xi, Yi, MOD)
+            ans = (ans + summ) % MOD                
+        return ans
 ```
 
 ### JAVA (`optimal.java`)
@@ -195,6 +172,47 @@ class Solution {
         return result;
     }
 }
+```
+
+### CPP (`solution.cpp`)
+
+```cpp
+class Solution {
+public:
+    long long modpow(long long x,long long y){
+        long long MOD = 1e9+7;
+        long long res = 1;
+        while(y>0){
+            if(y & 1){
+                res = res*x % MOD;
+            }
+            x = x*x %MOD;
+            y >>= 1;
+        }
+        return res;
+    }
+    int sumDecoded(vector<long long>& nums) {
+        int n = nums.size();
+        int result = 0;
+        int MOD = 1e9+7;
+        for(int i=0;i<n;i++){
+            long long x = nums[i];
+            long long width = nums[i]%10;
+            long long d = nums[i]/10;
+            string s = to_string(d);
+            string start = s.substr(0,width);
+            string end = s.substr(width);
+            cout<<start<<endl;
+            cout<<end<<endl;
+            long long xi = stoll(start);
+            long long yi = stoll(end);
+            long long p = modpow(xi,yi);
+            p = p%MOD;
+            result = (long long)(result+p)%MOD;
+        }
+        return result;
+    }
+};
 ```
 
 ---
