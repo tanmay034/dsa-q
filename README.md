@@ -2,7 +2,7 @@
 
 > Automatically tracked and synchronized using [DSASync](https://github.com/tanmay-devx/DSASync).
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-6-blue.svg) ![Easy](https://img.shields.io/badge/Easy-0-green.svg) ![Medium](https://img.shields.io/badge/Medium-6-yellow.svg) ![Hard](https://img.shields.io/badge/Hard-0-red.svg) ![LeetCode](https://img.shields.io/badge/LeetCode-6-orange.svg)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-7-blue.svg) ![Easy](https://img.shields.io/badge/Easy-0-green.svg) ![Medium](https://img.shields.io/badge/Medium-7-yellow.svg) ![Hard](https://img.shields.io/badge/Hard-0-red.svg) ![LeetCode](https://img.shields.io/badge/LeetCode-7-orange.svg)
 
 ---
 
@@ -10,6 +10,7 @@
 
 | Platform | Topic | Problem | Difficulty | Language |
 | :--- | :--- | :--- | :--- | :--- |
+| **LeetCode** | `Strings` | [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | 🟡 Medium | `CPP` |
 | **LeetCode** | `Strings` | [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | 🟡 Medium | `JAVA` |
 | **LeetCode** | `Strings` | [97. Interleaving String](https://leetcode.com/problems/interleaving-string/submissions/2208654189/) | 🟡 Medium | `PYTHON` |
 | **LeetCode** | `Algorithms` | [Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/) | 🟡 Medium | `PYTHON` |
