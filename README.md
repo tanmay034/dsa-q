@@ -10,7 +10,7 @@
 
 | Platform | Topic | Problem | Difficulty | Language |
 | :--- | :--- | :--- | :--- | :--- |
-| **LeetCode** | `Strings` | [97. Interleaving String](https://leetcode.com/problems/interleaving-string/submissions/2208655057/) | 🟡 Medium | `JAVA` |
+| **LeetCode** | `Strings` | [97. Interleaving String](https://leetcode.com/problems/interleaving-string/) | 🟡 Medium | `JAVA` |
 | **LeetCode** | `Strings` | [97. Interleaving String](https://leetcode.com/problems/interleaving-string/submissions/2208654189/) | 🟡 Medium | `PYTHON` |
 | **LeetCode** | `Algorithms` | [Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/) | 🟡 Medium | `PYTHON` |
 | **LeetCode** | `Algorithms` | [Count Subarrays with Distant Sums](https://leetcode.com/problems/count-subarrays-with-distant-sums/) | 🟡 Medium | `PYTHON` |
