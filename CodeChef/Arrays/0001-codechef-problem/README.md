@@ -1,6 +1,6 @@
 # CodeChef Problem
 
-> **Platform:** `CodeChef` | **Topic:** `Arrays` | **Languages:** `CPP, PYTHON` | [Problem Link](https://www.codechef.com/practice/course/arrays-new/ARRAYSP01/problems/CS2023_STK)
+> **Platform:** `CodeChef` | **Topic:** `Arrays` | **Languages:** `JAVA, CPP, PYTHON` | [Problem Link](https://www.codechef.com/practice/course/arrays-new/ARRAYSP01/problems/CS2023_STK)
 
 ---
 
@@ -85,11 +85,39 @@ Om
 ## Complexity Analysis
 
 - **Time Complexity:** `O(N²) — Nested loop traversal`
-- **Space Complexity:** `O(N) — Auxiliary data structure storage`
+- **Space Complexity:** `O(1) — Constant auxiliary space (in-place)`
 
 ---
 
 ## Solution
+
+### JAVA (`optimal.java`)
+
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int t = scanner.nextInt();
+
+        while (t-- > 0) {
+            int n = scanner.nextInt();
+            int[] a = new int[n];
+            int[] b = new int[n];
+
+            for (int i = 0; i < n; i++) {
+                a[i] = scanner.nextInt();
+            }
+
+            for (int i = 0; i < n; i++) {
+                b[i] = scanner.nextInt();
+            }
+        }
+        // Your code goes here
+    }
+}
+```
 
 ### CPP (`optimal.cpp`)
 
