@@ -2,7 +2,7 @@
 
 > Automatically tracked and synchronized using [DSASync](https://github.com/tanmay-devx/DSASync).
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-3-blue.svg) ![Easy](https://img.shields.io/badge/Easy-0-green.svg) ![Medium](https://img.shields.io/badge/Medium-3-yellow.svg) ![Hard](https://img.shields.io/badge/Hard-0-red.svg) ![LeetCode](https://img.shields.io/badge/LeetCode-3-orange.svg)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-5-blue.svg) ![Easy](https://img.shields.io/badge/Easy-0-green.svg) ![Medium](https://img.shields.io/badge/Medium-5-yellow.svg) ![Hard](https://img.shields.io/badge/Hard-0-red.svg) ![LeetCode](https://img.shields.io/badge/LeetCode-5-orange.svg)
 
 ---
 
@@ -10,9 +10,11 @@
 
 | Platform | Topic | Problem | Difficulty | Language |
 | :--- | :--- | :--- | :--- | :--- |
-| **LeetCode** | `Arrays` | [4039. Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/) | 🟡 Medium | `PYTHON` |
-| **LeetCode** | `Arrays` | [4039. Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/submissions/2207838167/) | 🟡 Medium | `CPP` |
-| **LeetCode** | `Arrays` | [4039. Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/description/) | 🟡 Medium | `JAVA` |
+| **LeetCode** | `Strings` | [97. Interleaving String](https://leetcode.com/problems/interleaving-string/submissions/2208654189/) | 🟡 Medium | `PYTHON` |
+| **LeetCode** | `Algorithms` | [Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/) | 🟡 Medium | `PYTHON` |
+| **LeetCode** | `Algorithms` | [Count Subarrays with Distant Sums](https://leetcode.com/problems/count-subarrays-with-distant-sums/) | 🟡 Medium | `PYTHON` |
+| **LeetCode** | `Algorithms` | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | 🟡 Medium | `CPP` |
+| **LeetCode** | `Arrays` | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟡 Medium | `CPP` |
 
 ---
 
